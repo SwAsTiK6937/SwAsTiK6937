@@ -67,9 +67,5 @@ I also ship full-stack apps and build horror games on the side.
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SwAsTiK6937&show_icons=true&hide_border=true&count_private=true&theme=github_dark" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwAsTiK6937&layout=compact&hide_border=true&langs_count=6&exclude_repo=Re3,Black_hole&theme=github_dark" alt="Top languages">
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=SwAsTiK6937&hide_border=true&theme=github-dark-blue" alt="GitHub streak">
 </p>
